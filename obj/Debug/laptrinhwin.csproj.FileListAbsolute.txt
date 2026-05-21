@@ -1,0 +1,17 @@
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\bin\Debug\laptrinhwin.exe.config
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\bin\Debug\laptrinhwin.exe
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\bin\Debug\laptrinhwin.pdb
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.csproj.AssemblyReference.cache
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.HoaDon.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.khachhang.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.FormLogin.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.frmMain.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.nhanhvien.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.Properties.Resources.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.Room.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.TaiKhoan.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.ThanhToan.resources
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.csproj.GenerateResource.cache
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.csproj.CoreCompileInputs.cache
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.exe
+D:\A CNTT\TLU\Window-programming\source\MusicBoxManagement\obj\Debug\laptrinhwin.pdb

@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:taikhoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|d:\\a cntt\\tlu\\window-programming\\source\\musicboxmanagement\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|d:\\a cntt\\tlu\\window-programming\\source\\musicboxmanagement\\room.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:room.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|d:\\a cntt\\tlu\\window-programming\\source\\musicboxmanagement\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|d:\\a cntt\\tlu\\window-programming\\source\\musicboxmanagement\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:thanhtoan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|d:\\a cntt\\tlu\\window-programming\\source\\musicboxmanagement\\nhanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:nhanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|d:\\a cntt\\tlu\\window-programming\\source\\musicboxmanagement\\khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:khachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|d:\\a cntt\\tlu\\window-programming\\source\\musicboxmanagement\\hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:hoadon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|d:\\a cntt\\tlu\\window-programming\\source\\musicboxmanagement\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D1C8720-C955-40A0-94AD-59D034E08E24}|laptrinhwin.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Room.Designer.cs",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\Room.Designer.cs",
+              "RelativeDocumentMoniker": "Room.Designer.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\Room.Designer.cs",
+              "RelativeToolTip": "Room.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwOAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:19:55.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\Room.cs",
+              "RelativeDocumentMoniker": "Room.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\Room.cs",
+              "RelativeToolTip": "Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:19:18.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Room.cs [Design]",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\Room.cs",
+              "RelativeDocumentMoniker": "Room.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\Room.cs [Design]",
+              "RelativeToolTip": "Room.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:12:32.002Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TaiKhoan.cs [Design]",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\TaiKhoan.cs",
+              "RelativeDocumentMoniker": "TaiKhoan.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\TaiKhoan.cs [Design]*",
+              "RelativeToolTip": "TaiKhoan.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T02:40:44.435Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DatabaseHelper.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\DatabaseHelper.cs",
+              "RelativeToolTip": "DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:08:10.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ThanhToan.cs [Design]",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\ThanhToan.cs",
+              "RelativeDocumentMoniker": "ThanhToan.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\ThanhToan.cs [Design]",
+              "RelativeToolTip": "ThanhToan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T02:40:47.888Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\FormLogin.cs",
+              "RelativeDocumentMoniker": "FormLogin.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\FormLogin.cs [Design]",
+              "RelativeToolTip": "FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T02:40:28.695Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "nhanhvien.cs [Design]",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\nhanhvien.cs",
+              "RelativeDocumentMoniker": "nhanhvien.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\nhanhvien.cs [Design]",
+              "RelativeToolTip": "nhanhvien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:02:46.819Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\frmMain.cs [Design]",
+              "RelativeToolTip": "frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T02:40:54.554Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "khachhang.cs [Design]",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\khachhang.cs",
+              "RelativeDocumentMoniker": "khachhang.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\khachhang.cs [Design]",
+              "RelativeToolTip": "khachhang.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:02:44.199Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HoaDon.cs [Design]",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\HoaDon.cs",
+              "RelativeDocumentMoniker": "HoaDon.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\HoaDon.cs [Design]",
+              "RelativeToolTip": "HoaDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T03:02:40.334Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\frmMain.cs",
+              "RelativeToolTip": "frmMain.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T02:45:52.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:10:38.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\FormLogin.cs",
+              "RelativeDocumentMoniker": "FormLogin.cs",
+              "ToolTip": "D:\\A CNTT\\TLU\\Window-programming\\source\\MusicBoxManagement\\FormLogin.cs",
+              "RelativeToolTip": "FormLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T16:07:19.643Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
